@@ -1,0 +1,6 @@
+{
+  "name": "CHESS MASTER PRO",
+  "description": "Premium black-and-gold Android-friendly chess game featuring a multi-level AI engine, local 2-player mode, real-time WebSocket online multiplayer rooms and matchmaking, chess clocks, full rule enforcement, profiles, leaderboard, board themes, sound effects, and English/Sinhala language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

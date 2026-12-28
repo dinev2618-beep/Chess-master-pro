@@ -1,0 +1,34 @@
+{
+  "packageId": "com.chessmasterpro.app",
+  "host": "ais-pre-ebnfql7pk2e4gtw2prvbqp-167305920629.asia-northeast1.run.app",
+  "name": "CHESS MASTER PRO",
+  "launcherName": "ChessPro",
+  "display": "standalone",
+  "themeColor": "#09090B",
+  "navigationColor": "#09090B",
+  "navigationColorDark": "#09090B",
+  "navigationDividerColor": "#09090B",
+  "backgroundColor": "#09090B",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://ais-pre-ebnfql7pk2e4gtw2prvbqp-167305920629.asia-northeast1.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-pre-ebnfql7pk2e4gtw2prvbqp-167305920629.asia-northeast1.run.app/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 250,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "android"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "orientation": "any",
+  "webManifestUrl": "https://ais-pre-ebnfql7pk2e4gtw2prvbqp-167305920629.asia-northeast1.run.app/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "minSdkVersion": 21,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "generatorApp": "bubblewrap-cli"
+}
